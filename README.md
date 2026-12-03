@@ -4,7 +4,7 @@
 
 I build deep neural networks. 
 
-Guided by  principle evaluation as an engineering discipline: specify the intended behavior, establish a baseline, test failure conditions, and distinguish what the evidence demonstrates from what remains uncertain. My documentation makes the architecture, implementation choices, and limitations inspectable, giving others a foundation for reproduction, critical review, and informed extension.
+Guided by the principle that evaluation is an engineering discipline: specify intended behavior, establish a baseline, test failure conditions, and distinguish demonstrated results from uncertainty. My documentation makes architecture, implementation choices, and limitations inspectable, supporting reproduction, critical review, and informed extension.
 
 ## Portfolio overview
 
@@ -51,7 +51,7 @@ Each implementation links the engineering decision to source code and reviewable
 | Technical writing | [Reviewing an AI-agent trace importer with synthetic fixtures](docs/trace-importer-review.md) | A runnable walkthrough, expected output, diagnostic interpretation, and explicit limits |
 | Deployment and handoff | [Sentinel installation guide](https://github.com/Shawdaimarie/sentinel/blob/main/INSTALLING.md) and [first-run guide](https://github.com/Shawdaimarie/sentinel/blob/main/Sentinel/docs/FIRST_RUN.md) | Setup instructions and checks for someone approaching the project for the first time |
 
-The trace walkthrough records a local Python 3.12.14 run on October 12, 2026: nine fixture expectations matched and eight unit tests passed. These are synthetic checks, with the source revision and limitations recorded in the guide.
+As of December 3, 2026, the current default-branch GitHub Actions run passed the fixture checker, all 16 unit tests, and deterministic fixture regeneration. A local run in this workspace also passed the checker and unit tests; it does not replace supported-version CI or independent interoperability review. These synthetic checks cover only the documented fixture profile.
 
 ## Selected projects
 
