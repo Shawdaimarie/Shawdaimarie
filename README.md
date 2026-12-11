@@ -19,6 +19,7 @@ Guided by  principle evaluation as an engineering discipline: specify the intend
 | [Northstar](https://github.com/Shawdaimarie/ai-model-serving-and-workflow-platform) | Local serving and approval-workflow reference; demo backend by default | Public |
 | [Rill](https://github.com/Shawdaimarie/project-2-full-stack-application-development) | Interactive interface prototype with labeled sample diagnostics | Public |
 | [Nyx](https://github.com/Shawdaimarie/nyx-market-dashboard) | Market interface prototype; live provider integration remains a separate milestone | Public |
+| [Halo Three](https://github.com/Shawdaimarie/halo-three) | Desk-lamp studio viewer; finish and bulb stay in the browser | Public |
 | [CS–AI Path](https://github.com/Shawdaimarie/cs-ai-path) | Learning roadmap and resources; not a claim of course completion | Public |
 | [ServeScope](https://github.com/Shawdaimarie/servescope) | Local provider workspace and governance controls | Private; access required |
 | [Portfolio source](https://github.com/Shawdaimarie/essentialdigitalsolution) | Professional introduction, résumé, and case studies | Private; public portfolio linked below |
