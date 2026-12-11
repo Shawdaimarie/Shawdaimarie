@@ -10,6 +10,7 @@ Guided by  principle evaluation as an engineering discipline: specify the intend
 
 | Project | Purpose and scope | Access |
 |---|---|---|
+| [Nexus](https://github.com/Shawdaimarie/nexus) | Autonomous research agent; pinned build [v1.0.0](https://github.com/Shawdaimarie/nexus/releases/tag/v1.0.0) | Public |
 | [Sentinel](https://github.com/Shawdaimarie/sentinel) | Agent evaluation, authorization, audit verification; reference implementation | Public |
 | [Agent Trace Fixtures](https://github.com/Shawdaimarie/agent-trace-fixtures) | Synthetic malformed-trace cases and deterministic validation | Public |
 | [ATLAS](https://github.com/Shawdaimarie/atlas-water-screening) | Surface-water screening; independent scientific validation remains pending | Public |
