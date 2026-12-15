@@ -2,7 +2,7 @@
 
 **Software & AI/ML Engineer**
 
-I build deep neural networks. 
+I build deep neural networks & end to end web servers/apps
 
 Guided by  principle evaluation as an engineering discipline: specify the intended behavior, establish a baseline, test failure conditions, and distinguish what the evidence demonstrates from what remains uncertain. My documentation makes the architecture, implementation choices, and limitations inspectable, giving others a foundation for reproduction, critical review, and informed extension.
 
